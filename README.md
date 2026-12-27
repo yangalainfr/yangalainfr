@@ -16,12 +16,12 @@ I coordinate AI agents with Claude Code and MCP to plan tasks, write and test co
 
 ### Stack
 
-| | |
-| :-- | :-- |
-| **Front end** | Angular · TypeScript · RxJS · Signals · NgRx SignalStore · Tailwind CSS · Ionic |
-| **Back end** | Node.js · NestJS · GraphQL · PostgreSQL · Hasura · Keycloak · Java · Spring |
-| **DevOps** | Nx · Docker · AWS · Coolify · Linux · CI/CD |
-| **AI & quality** | Claude Code · MCP · GitHub Copilot · Vitest |
+<table>
+<tr><th align="left">Front end</th><td>Angular · TypeScript · RxJS · Signals · NgRx SignalStore · Tailwind CSS · Ionic</td></tr>
+<tr><th align="left">Back end</th><td>Node.js · NestJS · GraphQL · PostgreSQL · Hasura · Keycloak · Java · Spring</td></tr>
+<tr><th align="left">DevOps</th><td>Nx · Docker · AWS · Coolify · Linux · CI/CD</td></tr>
+<tr><th align="left">AI &amp; quality</th><td>Claude Code · MCP · GitHub Copilot · Vitest</td></tr>
+</table>
 
 ### Find me
 
